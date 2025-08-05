@@ -1,0 +1,259 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 80px;
+  background-color: #e0f6f9;
+  box-shadow: 0 5px 15px #0B2E33;
+  z-index: 999;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+.header-list{
+  display: flex;
+}
+.header-list-nav ul{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.header-list-nav ul li{
+  list-style-type: none;
+  position: relative;
+  padding: 0 20px;
+}
+.header-list-nav ul a{
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  color: #0B2E33;
+  transition: 0.3s ease;
+}
+.header-list-nav ul a:hover,
+.header-list-nav ul :active{
+  color: #4F7C82;
+  content: " ";
+}
+.header-logo a img{
+  width: 100px;
+  height: 70px;
+  border-radius: 50%;
+  box-shadow:0 5px 25px #0B2E33;
+}
+.header-list-icon a{
+  color: #0B2E33;
+  padding-left: 20px;
+  transition: 0.3s ease;
+}
+.header-list-icon a:hover,
+.header-list-icon a:active{
+  color: #4F7C82;
+}
+.header-list-nav ul a:hover::after,
+.header-list-nav ul a:active::after{
+  content: " ";
+  width: 30%;
+  height: 2px;
+  background-color: #4F7C82;
+  left: 20px;
+  bottom: -4px;
+  position: absolute;
+
+}
+#hero{
+  background-image:url("DALL·E 2025-02-01 22.21.58 - A stylish background image for an e-commerce clothing site featuring a male model. The model is wearing modern, trendy casual wear like a fitted t-shi.webp");
+  height: 100vh;
+  width: 100%;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 50px 80px;
+  margin-top: 98px;
+  
+}
+#hero h4{
+  padding-bottom:15px ;
+  font-size: 40px;
+}
+#hero h2{
+  font-size: 70px;
+}
+#hero h1{
+  color: #4F7C82;
+  font-size: 70px;
+}
+#hero button{
+  
+  background-color: transparent;
+  border: 0;
+ border-radius: 60px;
+  height: 60px;
+  width: 200px;
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: 700;
+  color: #4F7C82;
+  padding: 14px 6px;
+  
+}
+#hero button:hover{
+  background-color: whitesmoke;
+}
+#features{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 15px;
+}
+#features .f-box{
+  width: 255px;
+  text-align: center;
+  padding: 25px 15px; 
+  box-shadow: 10px 10px 5px #4F7C82;
+  border: 1px solid  #0B2E33;
+  margin: 15px 10px;
+  transition: box-shadow 0.3s;
+  border-radius: 15px;
+  cursor: pointer;
+}
+#features .f-box:hover{
+  box-shadow: 20px 20px 30px rgba(0, 0, 0, 0.06);
+}
+#features .f-box h6{
+  display: inline-block;
+  padding: 9px 8px 6px 8px;
+  line-height: 1;
+  font-size: 15px;
+  color: #4F7C82;
+  background-color: #e0f6f9;
+
+
+}
+.product .product-collection {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  margin: 0 60px;
+}
+.product h1, .product p{
+  text-align: center;
+  color: #4F7C82;
+  padding-top: 10px;
+
+}
+.product p{
+  padding-bottom: 10px;
+}
+.product .product-cart {
+  width: 300px;
+  border: 1px solid  #0B2E33;
+  padding: 13px;
+  margin-bottom: 30px;
+  border-radius: 15px;
+  position: relative;
+  box-shadow: 10px 10px 5px #4F7C82;
+  transition: box-shadow 0.2s;
+  cursor: pointer;
+}
+.product .product-cart img {
+  width: 100%;
+  border-radius: 25px;
+}
+.product .product-cart:hover {
+  box-shadow: 20px 20px 30px rgba(0, 0, 0, 0.06);
+}
+.product .product-cart span {
+  color: #4F7C82;
+  font-weight: 500;
+  line-height: 30px;
+}
+.product .product-cart h4 {
+  font-size: 18px;
+  color: rgb(41, 41, 41);
+}
+.product .product-cart .stars {
+  color: #e6ae2c;
+  padding: 6px 0;
+}
+.product .product-cart .price {
+  color:#4F7C82; 
+  padding: 4px 0;
+}
+.product .product-cart .buy-icon {
+  color: #4F7C82; 
+  background-color: #e0f6f9;;
+  padding: 15px;
+  border-radius: 50px;
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+}
+#off-banner{
+  background-image: url("features/DALL·E 2025-02-18 16.23.46 - A unique e-commerce website banner background with a clean white backdrop. The design features subtle abstract elements like thin geometric lines and .webp");
+  background-size: cover;
+  width: 100%;
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+#off-banner h1 {
+  color: #4F7C82;
+}
+#off-banner h3 {
+  color: #4F7C82;
+  padding: 20px 0;
+}
+button.normal{
+  font-size: 14px;
+  font-weight: 1000px;
+  padding: 15px 30px;
+  border-radius: 15px;
+  border: solid 2px black;
+  cursor: pointer;
+  outline: none;
+  color: #4F7C82;
+  background-color: transparent;
+  
+}
+button.normal:hover{
+  background-color: #e0f6f9;
+}
+
+#footer{
+  display: flex;
+  align-items:flex-start;
+  justify-content: space-between;
+  padding: 75px;
+  background-color: #e0f6f9;
+}
+#footer p, #footer a{
+  color: #4F7C82;
+  text-decoration: none;
+}
+#footer a:hover{
+  color:#088178;
+}
+#footer .about a{
+  display: block;
+  padding:8px 0;
+}
+#footer .myaccount a{
+  display: block;
+  padding:8px 0;
+}
+#footer .download img{
+  border: 2px solid black;
+  border-radius: 7px;
+}
